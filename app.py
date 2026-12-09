@@ -56,7 +56,7 @@ URLS = {
     "BD":  "https://clientbp.ppmainecoonghj.com",
     "RU":  "https://client.ru.freefiremobile.com",
 }
-JWT_API = "http://node54.lunes.host:3069/token"
+JWT_API = "https://prem-jwt-api-28nov.vercel.app/token"
 
 UA = "UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)"
 XGA_SV = "1789556611"
